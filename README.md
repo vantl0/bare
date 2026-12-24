@@ -2,12 +2,12 @@
 
 Windows optimization tool. Tiered approach: you choose Safe, Advanced, or Extreme. Nothing changes until you apply.
 
-Made by [iinze0](https://github.com/iinze0). MIT. Not affiliated with Talon or QuakedK.
+Made by [vantl0](https://github.com/vantl0). MIT. Not affiliated with Talon or QuakedK.
 
 | | |
 | --- | --- |
 | Version | 3.12 |
-| Release | [v3.12](https://github.com/iinze0/bare/releases/tag/v3.12) |
+| Release | [v3.12](https://github.com/vantl0/bare/releases/tag/v3.12) |
 | OS | Windows 10 and Windows 11 |
 | Run | Right-click `bare.bat`, run as administrator |
 | Script | `bare.ps1` (Apex core), same folder as the bat |
@@ -17,7 +17,7 @@ Made by [iinze0](https://github.com/iinze0). MIT. Not affiliated with Talon or Q
 
 ## Use
 
-1. Download [v3.12](https://github.com/iinze0/bare/releases/tag/v3.12). Do not pipe it into `iex`.
+1. Download [v3.12](https://github.com/vantl0/bare/releases/tag/v3.12). Do not pipe it into `iex`.
 2. Keep `bare.bat` and `bare.ps1` in the same folder.
 3. Right-click `bare.bat` and run as administrator.
 4. Type a number to toggle that line. The menu shows how many are on (green for ON).
